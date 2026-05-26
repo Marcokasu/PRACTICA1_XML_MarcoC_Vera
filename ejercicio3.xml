@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca>
+    <!-- Error en el identificador, todo valor debe estar entre comillas
+    Antes: id=001 | despues: id="001"
+    -->
+    <libro id="001">
+        <!-- XML distingue entre minusculas y mayusculas. La etiqueta de apertura 
+        comienza en minuscula y la de cierre empieza en mayuscula, ambas deben ser iguales.
+        Antes: <titulo></Titulo> | despues: <titulo></titulo>-->
+        <titulo>Introduccion a la programacion</titulo>
+        <autor>Carlos Mendez</autor>
+        <anio>2021</anio>
+    </libro>
+    <libro id="002">
+        <titulo>Bases de datos</titulo>
+        <autor>Laura Perez</autor>
+        <anio>2019</anio>
+    </libro>
+<!-- La etiqueta al final abria un segundo elemento raiz, un documento XML
+    solo puede tener un unico elemento raiz que contenga a todos los demas.
+    Antes: <biblioteca> (etiqueta raiz repetida) | despues: se elimina-->
+
+    <!-- Falta la etiqueta de cierre del elemento raiz. Toda etiqueta de apertura
+    debe tener su correspondiente cierre.
+    Antes: no existia </biblioteca> | despues: </biblioteca>-->
+</biblioteca>

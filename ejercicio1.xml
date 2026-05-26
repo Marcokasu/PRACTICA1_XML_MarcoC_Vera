@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<alumno semestre="5">
+    <nombre>Samuel</nombre>
+    <apellidos>De Luque Batuecas</apellidos>
+    <edad>27</edad>
+    <correo>vegetta777@gmail.com</correo>
+    <telefono>7777777777</telefono>
+    <direccion>
+        <calle>
+            Alvarado
+        </calle>
+        <colonia>
+            Centro
+        </colonia>
+        <ciudad>
+            Andorra la Vella
+        </ciudad>
+    </direccion>
+</alumno>

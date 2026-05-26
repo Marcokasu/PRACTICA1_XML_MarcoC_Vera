@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<grupo>
+
+    <!-- Primer alumno-->
+    <alumno id="001" turno="matutino">
+        <nombre>Willy Rex</nombre>
+        <carrera>Ingenieria Informatica</carrera>
+        <promedio>67</promedio>
+    </alumno>
+
+    <!-- Segundo alumno-->
+    <alumno id="777" turno="matutino">
+        <nombre>vegetta777</nombre>
+        <carrera>Arquitectura</carrera>
+        <promedio>77</promedio>
+        <materias>
+            <materia>Desarrollo de App Web</materia>
+            <materia>Auditoria Informatica</materia>
+            <materia>Interconectividad de Redes</materia>
+        </materias>
+    </alumno>
+
+    <!-- Tercer alumno-->
+    <alumno id="003" turno="vespertino">
+        <nombre>Jeffrey Einstein</nombre>
+        <carrera>Inenieria Aeronautica</carrera>
+        <promedio>13</promedio>
+    </alumno>
+</grupo>
